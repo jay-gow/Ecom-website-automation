@@ -1,0 +1,16 @@
+target/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+*.log
+.DS_Store
+test-output/
+screenshots/
+reports/
+driver/
+*.exe
+chromedriver*
+geckodriver*
